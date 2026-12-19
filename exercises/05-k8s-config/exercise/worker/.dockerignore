@@ -1,0 +1,10 @@
+.git
+.env
+.env.*
+!.env.example
+.golangci.yml
+compose.yaml
+Dockerfile
+.dockerignore
+*.pem
+*.key
