@@ -221,9 +221,9 @@ kubectl get pvc db-data
 ```
 
 Output:
-
 ```
-<paste the output here>
+NAME      STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE
+db-data   Bound    pvc-22bd8ba3-6c57-4582-b5f8-9acca58a33f5   1Gi        RWO            standard       <unset>                 38h
 ```
 
 The votes survived because the data is on the PVC `db-data`, which is a volume on the node and not on the Pod. Deleting the Pod does not delete the volume. The PV has the reclaim policy `Delete`, so deleting the PVC itself would remove the data, which is why the PVC was not touched.
