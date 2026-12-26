@@ -42,3 +42,4 @@ coverage.out
 
 # Output of the session 09 tutorial
 sessions/09-workspaces/out/
+*tfplan
